@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "jjkawait",
+  "version": "${version}",
+  "name": "Minecraft JJK AWAIT",
+  "description": "Curse energy sorcery inspired by the Jujutsu Kaisen anime: pick a path from your Origin Tome, exorcise curses, and level up.",
+  "authors": ["JJK AWAIT"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.jjkawait.JjkAwait"],
+    "client": ["com.jjkawait.client.JjkAwaitClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
