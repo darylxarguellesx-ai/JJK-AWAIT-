@@ -11,6 +11,8 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
+      - name: Generate textures
+        run: pip install pillow && python3 tools/gen_assets.py
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 8.14.3
